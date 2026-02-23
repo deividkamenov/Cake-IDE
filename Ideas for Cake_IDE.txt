@@ -1,0 +1,18 @@
+done:
+removed the unnececery language coloring
+removed unnececery elements
+made the coloring suatable for cake
+to make the save function with .cake extention
+to fix the exit yesNoCanecl buttons 
+to make possible execution of commands without closing cmd
+
+to do:       
+to fix the search algorithm
+to find place of the console
+to remove the unnececery stuff about compilation
+to get the save location
+to make possible multiple files being opn at the same time
+
+to make flags functionality using a different form and checkoxes
+to make showing line number on each line that there's code on
+to make tab working as it has to

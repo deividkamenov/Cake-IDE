@@ -1,0 +1,31 @@
+Standard text editor options(open, save, save as, print)
+
+unlimited undo/redo
+cut, copy, paste, clear all text, select all
+
+search, 
+find and replace
+
+jump to top, jump to bottom
+
+Zoom in and out with "CTRL" + "+" and "-"
+zoom upto 250x
+
+highlighting "Cake" code
+Column position
+
+Hotkeys enabled
+
+prompt to save edited file
+
+Drag and drop
+auto indention(enble/disable aswell)
+
+auto open last file(enable/disable aswell)
+
+auto save file on update(enable/disable aswell)
+
+auto save text size(enable/disable aswell)
+
+word wrap(enable/disable aswell)
+

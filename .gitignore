@@ -1,0 +1,41 @@
+# CAke IDE / Visual Studio ignore rules
+
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Rr]elease/
+[Dd]ebug/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+package-lock.json
+
+# Rider / ReSharper / other JetBrains
+*.DotSettings.user
+.idea/
+
+# OS / misc
+[Tt]humbs.db
+ehthumbs.db
+Desktop.ini
+*.log
+
+# Temporary files
+~$*
+*.tmp
+*.bak
+
+# Tooling caches
+.cache/
+
